@@ -1,4 +1,4 @@
-from bot import get_response
+from Practice1.bot import get_response
 
 tests = {
     "Привет!": "Здравствуйте!",

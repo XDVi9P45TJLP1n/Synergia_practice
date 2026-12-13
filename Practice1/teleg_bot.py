@@ -1,5 +1,5 @@
 import telebot
-from bot import get_response
+from Practice1.bot import get_response
 
 TOKEN = "token"
 bot = telebot.TeleBot(TOKEN)
